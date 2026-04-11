@@ -9,6 +9,7 @@ import connectCloudinary from "./configs/cloudinary.js";
 
 const app = express();
 
+console.log("MONGO URI:", process.env.MONGODB_URI);
 await connectDB();
 connectCloudinary();
 
