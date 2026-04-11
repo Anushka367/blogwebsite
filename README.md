@@ -172,7 +172,7 @@ This project is licensed under the MIT License.
 
 **Mannat Thukral**
 
-* CSE Student | Developer | Content Creator
+* CSE Student | Developer 
 
 ---
 
