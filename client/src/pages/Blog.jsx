@@ -128,6 +128,17 @@ const Blog = () => {
                     </div>
                 </div>
             </div>
+            <div className="max-w-5xl mx-auto mt-16">
+              <h3 className="text-xl font-semibold mb-6">Related Blogs</h3>
+               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            {blogs
+                .filter((b) => b.category === data.category && b._id !== data._id)
+                .slice(0, 3)
+                .map((blog) => (
+                  <BlogCard key={blog._id} blog={blog} />
+           ))}
+  </div>
+</div>
             <Footer />
         </div>
     ) : (
