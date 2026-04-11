@@ -68,7 +68,7 @@ const Blog = () => {
         fetchBlogData();
         fetchComments();
     }, []);
-    const currentUrl = window.location.href;
+    
     return data ? (
         <div className="relative">
             <img src={assets.gradientBackground} alt="" className="absolute -top-50 -z-1 opacity-50" />
@@ -128,17 +128,6 @@ const Blog = () => {
                     </div>
                 </div>
             </div>
-            <div className="max-w-5xl mx-auto mt-16">
-              <h3 className="text-xl font-semibold mb-6">Related Blogs</h3>
-               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            {blogs
-                .filter((b) => b.category === data.category && b._id !== data._id)
-                .slice(0, 3)
-                .map((blog) => (
-                  <BlogCard key={blog._id} blog={blog} />
-           ))}
-  </div>
-</div>
             <Footer />
         </div>
     ) : (
